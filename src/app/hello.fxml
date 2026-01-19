@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="app.SweetBiteController"
+            style="-fx-background-color: #FFF6EC;">
+
+    <!-- HEADER -->
+    <top>
+    <VBox alignment="CENTER" spacing="5"
+          style="-fx-background-color: #D2691E; -fx-padding: 20;">
+        
+        <Label text="🍪 SweetBite Cookies 🍪"
+               style="-fx-font-size: 22px;
+                      -fx-font-weight: bold;
+                      -fx-text-fill: white;"/>
+
+        <Label text="💛 Baked with Love, Served with Joy 💛"
+               style="-fx-text-fill: #FFE4C4;"/>
+
+    </VBox>
+</top>
+
+    <!-- CONTENT -->
+    <center>
+        <VBox spacing="14"
+              style="-fx-background-color: white;
+                     -fx-background-radius: 15;
+                     -fx-padding: 20;">
+                     <!--jarak elemen-->
+
+            <Label text="Nama Pembeli"/>
+            <TextField fx:id="tfNama"/>
+
+            <Label text="Jenis Cookies"/>
+            <!-- ❗ TIDAK PAKAI onAction -->
+            <ComboBox fx:id="cbJenis"/>
+
+            <Label text="Varian Rasa"/>
+            <ComboBox fx:id="cbVarian"/>
+
+            <Label text="Jumlah Cookies"/>
+            <TextField fx:id="tfJumlah"/>
+
+            <Label text="Total Harga"/>
+            <TextField fx:id="tfTotal"
+                        editable="false"
+                        style="-fx-background-color: #F5F5F5;"/>
+
+
+            <Label text="Uang Pembayaran"/>
+            <TextField fx:id="tfBayar"/>
+
+            <Button text="Proses Pembelian"
+                    onAction="#prosesPembelian"
+                    style="-fx-background-color: #D2691E;
+                           -fx-text-fill: white;
+                           -fx-font-size: 14px;
+                           -fx-background-radius: 10;"/>
+
+            <Separator/> 
+            <!-- Garis pemisah -->
+
+            <Label text="Struk Pembelian"/>
+            <TextArea fx:id="output"
+                    editable="false"
+                    prefHeight="300"
+                    style="-fx-font-family: 'monospace';"/>
+
+        </VBox>
+    </center>
+
+    <bottom>
+        <Label text="© 2026 SweetBite Cookies"
+               BorderPane.alignment="CENTER"
+               style="-fx-padding: 10; -fx-text-fill: gray;"/>
+    </bottom>
+
+</BorderPane>

@@ -1,0 +1,15 @@
+{
+    "java.configuration.runtimes": [
+        {
+           "name": "JavaSE-25",
+            "path": "/Library/Java/JavaVirtualMachines/temurin-25.jdk/Contents/Home",
+            "default": true
+        }
+    ],
+    "java.project.referencedLibraries": [
+        "/Users/adeliarizkycantika/javafx/lib/**/*.jar",
+        "/Users/adeliarizkycantika/Downloads/postgresql-42.7.3.jar"
+    ]
+}
+  
+  
