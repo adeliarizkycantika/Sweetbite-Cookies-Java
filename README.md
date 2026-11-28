@@ -406,7 +406,7 @@ tidak ditampilkan pada screenshot yang diunggah.
 ## Struktur Project
 
 ```text
-Sweetbite_Cookies/
+Sweetbite-Cookies-Java/
 │
 ├── .vscode/
 │
@@ -502,13 +502,13 @@ Lingkungan pengembangan aplikasi membutuhkan:
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/adeliarizkycantika/Sweetbite_Cookies.git
+git clone https://github.com/adeliarizkycantika/Sweetbite-Cookies-Java.git
 ```
 
 ### 2. Masuk ke Folder Project
 
 ```bash
-cd Sweetbite_Cookies
+cd Sweetbite-Cookies-Java
 ```
 
 ### 3. Konfigurasi Lingkungan Java
